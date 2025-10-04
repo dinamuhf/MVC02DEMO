@@ -4,4 +4,9 @@
     <TargetFramework>net9.0</TargetFramework>
   </PropertyGroup>
 
+  <ItemGroup>
+    <Folder Include="www.root\css\" />
+    <Folder Include="www.root\images\" />
+  </ItemGroup>
+
 </Project>
