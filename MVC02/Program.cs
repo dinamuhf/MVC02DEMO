@@ -37,13 +37,15 @@ namespace MVC02
                
            // }
            // );
-           app.MapControllerRoute(
+           app.UseStaticFiles();
+            app.MapControllerRoute(
                 name: "default",
-                pattern: "{controller=Movies}/{action=Index}/{id:regex(^\\d{{2}}$) ?}"
-               // defaults: new { controller = "Movies", action = "Index" }
+                pattern: "{controller=Home}/{action=Index}/{id:int?}",
+                defaults: new { controller = "Home", action = "Index" }
 
                 );
             app.Run();
+
         }
 
     }

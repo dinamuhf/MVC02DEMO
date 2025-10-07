@@ -1,0 +1,46 @@
+﻿ 
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Index</title>
+    <link href="~/lib/bootstrap/css/bootstrap.css" rel="stylesheet" />
+</head>
+<body>
+    @*start header*@
+    <header>
+        <center>
+            <nav class="mt-5">
+                <a class="btn btn-primary m-2" href="/Home/Index">Home</a>
+                <a class="btn btn-warning m-2" href="/Home/Privacy">Privacy</a>
+                <a class="btn btn-success" href="/Home/AboutUs">AboutUs</a>
+                <a class="btn btn-secondary" href="/Home/ContactUs">Contact</a>
+              
+            </nav>
+        </center>
+    </header>
+    @*end header*@
+
+    @*start body*@
+    <section>
+        <center>
+            <div class="mt-2 bg-primary p-5 w-75">
+               <h1> Welcome to Home page</h1>
+                <p>Route academy</p>
+            </div>
+        </center>
+    </section>
+    @*end body*@
+    @*start footer*@
+    <footer>
+        <center>
+            <div class="mt-5 bg-dark text-white p-3">
+                <p>CopyRights &copy;Route @DateTime.Now Year</p>
+            </div>
+        </center>
+    </footer>
+    @*end footer*@
+</body>
+</html>
