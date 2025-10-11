@@ -1,0 +1,12 @@
+﻿global using Microsoft.EntityFrameworkCore;
+global using Microsoft.EntityFrameworkCore.Metadata.Builders;
+global using RouteG04.DAL.Models;
+global using RouteG04.DAL.Data.Contexts;
+global using System.Reflection;
+global using System.Collections.Generic;
+global using System;
+global using System.Linq;
+global using System.Text;
+global using System.Threading.Tasks;
+global using RouteG04.DAL.Data.Configrations;
+global using RouteG04.DAL.Repositorise;
